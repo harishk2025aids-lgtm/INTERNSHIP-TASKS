@@ -1,4 +1,5 @@
 # TASK-DAY-WISE-LIST
+# TASK-DAY-WISE-LIST
 
 ## About the Project
 This repository contains my daily tasks and practice activities completed during my internship.
@@ -17,11 +18,24 @@ The project is organized into separate folders based on days to make the tasks e
 | DAY6 | Day 6 tasks and practice |
 | DAY7 | Day 7 tasks and practice |
 | DAY8 | Day 8 tasks and practice |
+| DAY9 | Day 9 tasks and practice |
+| DAY10 | Day 10 tasks and practice |
+| DAY11 | Day 11 tasks and practice |
+| DAY 12 | Day 12 frontend and Node.js/Docker practice |
+| DAY 13 | PulseWorks full-stack team task workspace (React, Express, MongoDB, and Socket.IO) |
+| DAY 14 | Node.js calculator, Jest tests, and an Express server example |
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
+- Node.js and Express
+- Vite
+- React
+- MongoDB
+- Socket.IO
+- Docker
+- Jest
 
 ## Purpose
 - Improve programming skills.
@@ -33,4 +47,4 @@ The project is organized into separate folders based on days to make the tasks e
 All tasks are maintained in their respective day-wise folders.
 
 ## Author
-Harish K(66)
+HARISH K
